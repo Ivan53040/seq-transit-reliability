@@ -13,13 +13,13 @@
     "deploy:github": "cdk --app \"npx tsx bin/github.ts\" deploy SeqTransitGitHubStack"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
-    "aws-cdk": "2.1145.0",
-    "tsx": "4.23.15",
-    "typescript": "5.9.3"
+    "@types/node": "26.6.12",
+    "aws-cdk": "2.1150.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "2.278.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "10.8.1"
   }
 }
